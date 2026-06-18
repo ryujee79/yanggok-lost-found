@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#741b35">
+  <title>양곡고 LOST &amp; FOUND</title>
+  <style>
+    html, body {
+      width: 100%;
+      height: 100%;
+      margin: 0;
+      overflow: hidden;
+      background: #f7f5f4;
+    }
+
+    .app-frame {
+      display: block;
+      width: 100%;
+      height: 100%;
+      border: 0;
+      background: #f7f5f4;
+    }
+
+    .fallback {
+      position: fixed;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background: #f7f5f4;
+      font-family: "Noto Sans KR", "Malgun Gothic", sans-serif;
+      text-align: center;
+      z-index: -1;
+    }
+
+    .fallback a {
+      color: #741b35;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+  <div class="fallback">
+    <p>
+      앱이 표시되지 않으면
+      <a href="https://script.google.com/macros/s/AKfycbxztpdgs0jewVWMZsCtaGLjEoceJ5vJZqmS9Dr5VXxKPvPpFjXh06OtUXPBMq7ozXQjBA/exec" target="_blank" rel="noopener">여기를 눌러 실행하세요.</a>
+    </p>
+  </div>
+
+  <iframe
+    class="app-frame"
+    src="https://script.google.com/macros/s/AKfycbxztpdgs0jewVWMZsCtaGLjEoceJ5vJZqmS9Dr5VXxKPvPpFjXh06OtUXPBMq7ozXQjBA/exec"
+    title="양곡고 LOST &amp; FOUND"
+    allow="camera; clipboard-read; clipboard-write"
+    referrerpolicy="strict-origin-when-cross-origin">
+  </iframe>
+</body>
+</html>
